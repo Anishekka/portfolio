@@ -1,0 +1,14 @@
+{
+  "name": "anish-raj-ekka-product-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive product-thinking portfolio for Anish Raj Ekka, aspiring Product Manager.",
+  "scripts": {
+    "serve": "node server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

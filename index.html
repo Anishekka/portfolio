@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050812" />
+    <meta
+      name="description"
+      content="Anish Raj Ekka — aspiring Product Manager. Explore an interactive product case study across ten stages, from problem discovery to analytics."
+    />
+    <meta property="og:title" content="Anish Raj Ekka · Aspiring Product Manager" />
+    <meta
+      property="og:description"
+      content="An interactive product-thinking portfolio built around one honest case study and ten product management stages."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <title>Anish Raj Ekka · Aspiring Product Manager</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Anish Raj Ekka, back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 3 35 11.5v17L20 37 5 28.5v-17L20 3Z" stroke="currentColor" stroke-width="1.6" />
+              <path d="M20 10 28.5 15v10L20 30l-8.5-5V15L20 10Z" stroke="currentColor" stroke-width="1.2" opacity=".55" />
+              <circle cx="20" cy="20" r="2.8" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Anish Raj Ekka</strong>
+            <small>Aspiring Product Manager</small>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#journey">Journey</a>
+          <a href="#case-study">Case study</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a
+          class="header-github"
+          href="https://github.com/Anishekka"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Anishekka's GitHub profile in a new tab"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.13.68-3.79-1.5-3.79-1.5-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.71 1.15 2.6.82.1-.69.39-1.16.71-1.43-2.49-.28-5.11-1.24-5.11-5.5 0-1.22.43-2.21 1.15-2.99-.12-.28-.5-1.41.11-2.94 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.53.23 2.66.11 2.94.72.78 1.15 1.77 1.15 2.99 0 4.27-2.62 5.22-5.12 5.49.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow-row">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <p class="eyebrow">Aspiring Product Manager · Product-thinking portfolio</p>
+            </div>
+
+            <h1 id="hero-title">
+              Turning messy problems into
+              <span class="text-gradient">clear product decisions.</span>
+            </h1>
+
+            <p class="hero-lede">
+              I’m <strong>Anish Raj Ekka</strong>, an aspiring Product Manager and B.Tech Computer Science student
+              beginning my career in product management. I study user problems, structure requirements, and document
+              product thinking — one stage at a time.
+            </p>
+
+            <p class="hero-secondary">
+              This site is built as a case-study experience, not a list of buzzwords. Follow the ten stages from
+              discovery to analytics and see exactly what I’ve practiced, what I understand, and what I’m still
+              learning.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#journey">
+                Explore the journey
+                <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+              <a class="btn btn-ghost" href="#case-study">View the case study</a>
+            </div>
+
+            <div class="hero-meta" aria-label="Professional snapshot">
+              <span class="meta-chip"><i class="pulse" aria-hidden="true"></i> Available for PM internships</span>
+              <span class="meta-chip">B.Tech CSE · Expected 2027</span>
+              <span class="meta-chip">Remote / Hybrid / On-site</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="visual-halo" aria-hidden="true"></div>
+            <canvas
+              id="ecosystem-canvas"
+              role="img"
+              tabindex="0"
+              aria-label="Interactive product ecosystem. A floating 3D core connects to six nodes: Users, Research, Strategy, Design, Development and Analytics. Move the pointer or use arrow keys to highlight a node and read its description."
+            ></canvas>
+            <p class="sr-only">
+              An abstract visual identity representing a product ecosystem. There is no personal photograph on this
+              website.
+            </p>
+            <div class="visual-caption">
+              <span class="caption-line" aria-hidden="true"></span>
+              <span>Product ecosystem · concept visual</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container hero-footnote">
+          <span>01 — 10</span>
+          <span>Ten stages · one honest case study</span>
+          <span>Scroll to begin</span>
+        </div>
+      </section>
+
+      <!-- POSITIONING STRIP -->
+      <section class="positioning" aria-label="Professional positioning">
+        <div class="container positioning-grid">
+          <div class="position-item">
+            <span class="position-number">10</span>
+            <p>product stages explored</p>
+          </div>
+          <div class="position-item">
+            <span class="position-number">01</span>
+            <p>documented case study</p>
+          </div>
+          <div class="position-item">
+            <span class="position-number">Beginner</span>
+            <p>by design, not by accident</p>
+          </div>
+          <div class="position-item">
+            <span class="position-number">CSE</span>
+            <p>technical foundation</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="journey-section" id="journey" aria-labelledby="journey-title">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="section-kicker">The product journey</p>
+            <h2 id="journey-title">Ten stages. One honest case study.</h2>
+            <p class="section-intro">
+              Follow how I think from problem discovery to analytics. Each stage separates what I understand, what I
+              practiced in the MMR case study, and what I’m still learning. No fabricated metrics — just visible
+              product thinking.
+            </p>
+          </header>
+        </div>
+
+        <div class="container journey-layout">
+          <nav class="journey-rail" aria-label="Product journey progress">
+            <p class="rail-label">Journey</p>
+            <ol>
+              <li><a href="#stage-1" data-rail="1" aria-label="Stage 1: Problem Discovery"><span></span></a></li>
+              <li><a href="#stage-2" data-rail="2" aria-label="Stage 2: Research"><span></span></a></li>
+              <li><a href="#stage-3" data-rail="3" aria-label="Stage 3: Strategy"><span></span></a></li>
+              <li><a href="#stage-4" data-rail="4" aria-label="Stage 4: Prioritization"><span></span></a></li>
+              <li><a href="#stage-5" data-rail="5" aria-label="Stage 5: Roadmap"><span></span></a></li>
+              <li><a href="#stage-6" data-rail="6" aria-label="Stage 6: PRD"><span></span></a></li>
+              <li><a href="#stage-7" data-rail="7" aria-label="Stage 7: Design"><span></span></a></li>
+              <li><a href="#stage-8" data-rail="8" aria-label="Stage 8: Development"><span></span></a></li>
+              <li><a href="#stage-9" data-rail="9" aria-label="Stage 9: Launch"><span></span></a></li>
+              <li><a href="#stage-10" data-rail="10" aria-label="Stage 10: Analytics"><span></span></a></li>
+            </ol>
+            <p class="rail-percent" id="rail-percent">0%</p>
+          </nav>
+
+          <div class="journey-main">
+            <div class="mobile-progress" id="mobile-progress">
+              <div class="mobile-progress__meta">
+                <span id="mobile-stage-label">Stage 01 · Problem Discovery</span>
+                <span id="mobile-stage-count">01 / 10</span>
+              </div>
+              <div class="mobile-progress__track"><span id="mobile-progress-fill"></span></div>
+            </div>
+
+            <div class="journey-track" id="journey-track">
+              <div class="journey-line" aria-hidden="true"><span id="journey-line-fill"></span></div>
+
+              <!-- STAGE 1 -->
+              <article class="stage reveal" id="stage-1" data-stage="1" data-title="Problem Discovery">
+                <div class="stage-marker" aria-hidden="true"><span>01</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 01 · Discovery</p>
+                    <h3>Problem Discovery</h3>
+                    <p class="stage-question">“What is actually slowing the user down?”</p>
+                    <ul class="stage-points">
+                      <li>I frame the job to be done before jumping to features.</li>
+                      <li>
+                        In MMR, I looked at applying for jobs as a sequence of tools and manual handoffs rather than a
+                        single experience.
+                      </li>
+                      <li>I separated context, friction, and opportunity into a simple problem frame.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Basis:</strong> case-study brief and public workflow — not field research data.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--problem">
+                      <div class="artifact-top"><span>PROBLEM FRAME</span><span class="artifact-tag">Case-study analysis</span></div>
+                      <div class="frame-grid">
+                        <div><small>Context</small><p>Applying to multiple roles</p></div>
+                        <div><small>Friction</small><p>Switching between resume, mail, and letters</p></div>
+                        <div><small>Opportunity</small><p>One place for the workflow</p></div>
+                      </div>
+                      <div class="artifact-footer"><span class="mini-dot"></span> Observed workflow, not measured pain</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 2 -->
+              <article class="stage reveal" id="stage-2" data-stage="2" data-title="Research">
+                <div class="stage-marker" aria-hidden="true"><span>02</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 02 · Understand</p>
+                    <h3>Research</h3>
+                    <p class="stage-question">“What do we need to learn next?”</p>
+                    <ul class="stage-points">
+                      <li>I know the basics of user research, competitor analysis, market research, and feedback synthesis.</li>
+                      <li>For MMR, I organised a research plan around workflow walkthroughs, feature comparisons, and feedback themes.</li>
+                      <li>I have not run a formal interview study; this is a learning case study.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> research plan, not executed interviews.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--research">
+                      <div class="artifact-top"><span>RESEARCH PLAN</span><span class="artifact-tag">Planned</span></div>
+                      <div class="method-list">
+                        <div class="method-row"><span class="method-index">01</span><div><strong>Workflow walkthrough</strong><small>Map steps from resume to send</small></div><span class="method-state">Planned</span></div>
+                        <div class="method-row"><span class="method-index">02</span><div><strong>Competitor scan</strong><small>Compare standalone vs unified tools</small></div><span class="method-state">Planned</span></div>
+                        <div class="method-row"><span class="method-index">03</span><div><strong>Feedback synthesis</strong><small>Group recurring usability themes</small></div><span class="method-state">Planned</span></div>
+                      </div>
+                      <div class="artifact-footer">No participant data is claimed</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 3 -->
+              <article class="stage reveal" id="stage-3" data-stage="3" data-title="Strategy">
+                <div class="stage-marker" aria-hidden="true"><span>03</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 03 · Direction</p>
+                    <h3>Strategy</h3>
+                    <p class="stage-question">“Which user problem is worth solving first?”</p>
+                    <ul class="stage-points">
+                      <li>I connect a user goal to a product bet and a clear boundary.</li>
+                      <li>For MMR, the bet was reducing tool-switching by centralising resume, letter, email, and help.</li>
+                      <li>I keep strategy as a hypothesis until it is validated with users.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> hypothesis, not proven outcome.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--strategy">
+                      <div class="artifact-top"><span>STRATEGY CANVAS</span><span class="artifact-tag">Hypothesis</span></div>
+                      <div class="strategy-flow">
+                        <div><small>User goal</small><strong>Apply consistently without tool-hopping</strong></div>
+                        <span aria-hidden="true">→</span>
+                        <div><small>Product bet</small><strong>One connected desktop workflow</strong></div>
+                        <span aria-hidden="true">→</span>
+                        <div><small>Boundary</small><strong>Job application support, not a job board</strong></div>
+                      </div>
+                      <div class="artifact-footer">Direction before delivery</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 4 -->
+              <article class="stage reveal" id="stage-4" data-stage="4" data-title="Prioritization">
+                <div class="stage-marker" aria-hidden="true"><span>04</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 04 · Focus</p>
+                    <h3>Prioritization</h3>
+                    <p class="stage-question">“What should come first, and why?”</p>
+                    <ul class="stage-points">
+                      <li>I understand impact-versus-effort thinking and user-story mapping.</li>
+                      <li>I grouped MMR functionality into a core workflow — resume, letter, email — and support modules.</li>
+                      <li>The matrix below is qualitative and illustrative; it is not measured impact data.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> concept exercise, no KPI claims.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--matrix">
+                      <div class="artifact-top"><span>PRIORITY MATRIX</span><span class="artifact-tag">Illustrative</span></div>
+                      <div class="matrix-plot">
+                        <span class="matrix-label matrix-label--y">Impact →</span>
+                        <span class="matrix-label matrix-label--x">Effort →</span>
+                        <div class="matrix-cell matrix-cell--core">
+                          <span class="matrix-dot" style="--x: 28%; --y: 24%"><i></i>Resume</span>
+                          <span class="matrix-dot" style="--x: 42%; --y: 34%"><i></i>Batch email</span>
+                          <span class="matrix-dot" style="--x: 34%; --y: 56%"><i></i>HR letter</span>
+                        </div>
+                        <div class="matrix-cell matrix-cell--support">
+                          <span class="matrix-dot" style="--x: 24%; --y: 74%"><i></i>Help</span>
+                          <span class="matrix-dot" style="--x: 30%; --y: 88%"><i></i>Contact</span>
+                        </div>
+                      </div>
+                      <div class="artifact-footer">Qualitative grouping, not scored metrics</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 5 -->
+              <article class="stage reveal" id="stage-5" data-stage="5" data-title="Roadmap">
+                <div class="stage-marker" aria-hidden="true"><span>05</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 05 · Sequencing</p>
+                    <h3>Roadmap</h3>
+                    <p class="stage-question">“What is the next honest step?”</p>
+                    <ul class="stage-points">
+                      <li>I can draft basic roadmaps using Now / Next / Later horizons.</li>
+                      <li>My MMR roadmap separates what the repository already demonstrates from what I would explore next.</li>
+                      <li>No delivery dates or commitments are claimed here.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> learning artefact, not a delivery plan.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--roadmap">
+                      <div class="artifact-top"><span>ROADMAP VIEW</span><span class="artifact-tag">Proposed items marked</span></div>
+                      <div class="roadmap-columns">
+                        <div class="roadmap-column"><small>Now · Understand</small><p>Map workflow &amp; read repository</p><span>Case study</span></div>
+                        <div class="roadmap-column"><small>Next · Validate</small><p>Test email flow with real users</p><span>Proposed</span></div>
+                        <div class="roadmap-column"><small>Later · Explore</small><p>Application status tracker</p><span>Idea only</span></div>
+                      </div>
+                      <div class="artifact-footer">No dates · no committed scope</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 6 -->
+              <article class="stage reveal" id="stage-6" data-stage="6" data-title="PRD">
+                <div class="stage-marker" aria-hidden="true"><span>06</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 06 · Definition</p>
+                    <h3>PRD</h3>
+                    <p class="stage-question">“Could someone build the right thing from this doc?”</p>
+                    <ul class="stage-points">
+                      <li>I practiced PRDs, user stories, and acceptance criteria.</li>
+                      <li>For MMR, I defined requirements for modules and usability considerations: validation, attachments, progress, and help.</li>
+                      <li>These are documented case-study artefacts, not signed-off production specs.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> documented in case study.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--prd">
+                      <div class="artifact-top"><span>PRD EXCERPT</span><span class="artifact-tag">Case-study artefact</span></div>
+                      <div class="prd-story">
+                        <small>USER STORY</small>
+                        <p>As a job applicant, I want to attach my resume and send a batch of application emails so I can apply consistently.</p>
+                      </div>
+                      <div class="prd-criteria">
+                        <small>ACCEPTANCE CRITERIA</small>
+                        <ul>
+                          <li>Recipient list is validated before sending</li>
+                          <li>Attachment is confirmed per send</li>
+                          <li>Progress is visible during batch send</li>
+                        </ul>
+                      </div>
+                      <div class="artifact-footer">Requirement writing practice</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 7 -->
+              <article class="stage reveal" id="stage-7" data-stage="7" data-title="Design">
+                <div class="stage-marker" aria-hidden="true"><span>07</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 07 · Experience</p>
+                    <h3>Design</h3>
+                    <p class="stage-question">“Can a user find the next step without thinking?”</p>
+                    <ul class="stage-points">
+                      <li>I have Figma basics and can wireframe user flows and dashboard structure.</li>
+                      <li>For MMR, I mapped the dashboard around five modules and a linear workflow.</li>
+                      <li>The visual below is a concept study, not the app’s shipped interface.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> concept wireframe.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--wireframe">
+                      <div class="artifact-top"><span>DASHBOARD WIREFRAME</span><span class="artifact-tag">Concept</span></div>
+                      <div class="wireframe">
+                        <div class="wireframe-side">
+                          <span class="is-active">Dashboard</span><span>Resume</span><span>HR letter</span><span>Send mails</span><span>Help</span>
+                        </div>
+                        <div class="wireframe-main">
+                          <div class="wireframe-head"><span></span><span></span></div>
+                          <div class="wireframe-cards"><i></i><i></i><i></i></div>
+                          <div class="wireframe-flow"><span>Resume</span><b>→</b><span>Letter</span><b>→</b><span>Send</span></div>
+                        </div>
+                      </div>
+                      <div class="artifact-footer">Flow clarity over visual polish</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 8 -->
+              <article class="stage reveal" id="stage-8" data-stage="8" data-title="Development">
+                <div class="stage-marker" aria-hidden="true"><span>08</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 08 · Build</p>
+                    <h3>Development</h3>
+                    <p class="stage-question">“What does the build need to respect?”</p>
+                    <ul class="stage-points">
+                      <li>My B.Tech CSE background helps me read a JavaFX/Maven repository and discuss trade-offs.</li>
+                      <li>The public MMR repo implements PDF/DOCX export, Gmail SMTP sending, role templates, and help screens.</li>
+                      <li>I am not claiming code ownership; my documented focus is product definition and requirements.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> repository understanding, not claimed commits.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--build">
+                      <div class="artifact-top"><span>BUILD HANDOFF VIEW</span><span class="artifact-tag">Repository stack</span></div>
+                      <div class="stack-grid">
+                        <span>Java 18</span><span>JavaFX</span><span>FXML</span><span>Maven</span>
+                        <span>OpenPDF</span><span>Apache POI</span><span>Jakarta Mail</span><span>Gmail SMTP</span>
+                      </div>
+                      <div class="handoff-note"><span class="mini-dot"></span> Product definition by me · implementation by project repository</div>
+                      <div class="artifact-footer">Technical literacy, honest boundaries</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 9 -->
+              <article class="stage reveal" id="stage-9" data-stage="9" data-title="Launch">
+                <div class="stage-marker" aria-hidden="true"><span>09</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 09 · Release</p>
+                    <h3>Launch</h3>
+                    <p class="stage-question">“What must be true before we put it in front of users?”</p>
+                    <ul class="stage-points">
+                      <li>I understand launch readiness checks: onboarding, failure states, support path, and feedback loop.</li>
+                      <li>For MMR, I would prepare a checklist around Gmail app-password guidance, attachment checks, and issue reporting.</li>
+                      <li>No launch has been executed by me; this is a proposed plan.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> proposed — not executed.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--launch">
+                      <div class="artifact-top"><span>LAUNCH CHECKLIST</span><span class="artifact-tag">Proposed</span></div>
+                      <ul class="checklist">
+                        <li><span class="check-box" aria-hidden="true"></span> App-password setup guidance</li>
+                        <li><span class="check-box" aria-hidden="true"></span> Attachment confirmation before send</li>
+                        <li><span class="check-box" aria-hidden="true"></span> Clear failure + retry states</li>
+                        <li><span class="check-box" aria-hidden="true"></span> Visible support / issue path</li>
+                      </ul>
+                      <div class="artifact-footer">Unchecked on purpose — plan, not claim</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- STAGE 10 -->
+              <article class="stage reveal" id="stage-10" data-stage="10" data-title="Analytics">
+                <div class="stage-marker" aria-hidden="true"><span>10</span></div>
+                <div class="stage-body">
+                  <div class="stage-copy">
+                    <p class="stage-eyebrow">Stage 10 · Learning</p>
+                    <h3>Analytics</h3>
+                    <p class="stage-question">“How will we know if it helped?”</p>
+                    <ul class="stage-points">
+                      <li>I understand basic product metrics and feedback loops, with SQL basics.</li>
+                      <li>For MMR, I would watch activation, workflow completion, and drop-off points.</li>
+                      <li>No production data is shown. These are proposed learning questions.</li>
+                    </ul>
+                    <p class="stage-honesty"><strong>Status:</strong> proposed metrics, no measured results.</p>
+                  </div>
+                  <div class="stage-visual reveal" style="--delay: 100ms">
+                    <div class="artifact artifact--analytics">
+                      <div class="artifact-top"><span>LEARNING LOOP</span><span class="artifact-tag">Proposed metrics</span></div>
+                      <div class="metric-grid">
+                        <div><small>Activation</small><strong>First resume created</strong><span>Proposed</span></div>
+                        <div><small>Completion</small><strong>Resume → letter → sent</strong><span>Proposed</span></div>
+                        <div><small>Drop-off</small><strong>Step with most exits</strong><span>Proposed</span></div>
+                      </div>
+                      <div class="loop-arrows" aria-hidden="true"><span>Measure</span><b>→</b><span>Learn</span><b>→</b><span>Improve</span></div>
+                      <div class="artifact-footer">No production data displayed</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE STUDY -->
+      <section class="case-section" id="case-study" aria-labelledby="case-title">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="section-kicker">Case study in focus</p>
+            <h2 id="case-title">MMR — Job Application Assistant</h2>
+            <p class="section-intro">
+              A JavaFX desktop application that brings resume creation, HR letters, batch email, and help into one
+              workflow. I contributed the <strong>product analysis and documentation</strong> documented in my resume —
+              not a claimed code commit.
+            </p>
+            <div class="case-badges">
+              <span>Product-analysis case study</span>
+              <span>Public repository available</span>
+              <span>My role: analysis &amp; documentation</span>
+            </div>
+          </header>
+
+          <div class="case-grid">
+            <article class="case-card reveal">
+              <div class="case-card__icon" aria-hidden="true">01</div>
+              <h3>The problem I framed</h3>
+              <p>
+                Job applications often span separate tools: a resume editor, a letter template, and an email client.
+                I framed the opportunity as reducing those handoffs rather than adding another isolated feature.
+              </p>
+              <p class="case-card__label">Case-study analysis · not field research</p>
+            </article>
+
+            <article class="case-card reveal" style="--delay: 80ms">
+              <div class="case-card__icon" aria-hidden="true">02</div>
+              <h3>My documented contribution</h3>
+              <ul class="contribution-list">
+                <li>Analysed the application workflow and its repetitive activities</li>
+                <li>Organised functionality into resume, HR letter, and email modules</li>
+                <li>Defined feature requirements and user workflows</li>
+                <li>Evaluated validation, attachments, progress, and assistance considerations</li>
+              </ul>
+              <p class="case-card__label">From resume · analysis &amp; documentation</p>
+            </article>
+
+            <article class="case-card reveal" style="--delay: 160ms">
+              <div class="case-card__icon" aria-hidden="true">03</div>
+              <h3>Implemented in the repository</h3>
+              <p>
+                The public repository documents a JavaFX app with PDF/DOCX resume export, role-based HR letter
+                templates, Gmail SMTP batch sending with attachments, recipient validation, send progress, chatbot
+                help, and a contact screen.
+              </p>
+              <p class="case-card__label">Project team’s implementation · not my claimed commits</p>
+            </article>
+          </div>
+
+          <div class="case-split">
+            <article class="split-panel reveal">
+              <div class="split-heading"><span class="split-icon" aria-hidden="true">✓</span><h3>What exists in the repo</h3></div>
+              <ul class="split-list">
+                <li>Resume builder with PDF and DOCX output</li>
+                <li>HR letter templates for IT, Civil, and General roles</li>
+                <li>Batch email sender using Gmail SMTP</li>
+                <li>Recipient validation and send progress tracking</li>
+                <li>Chatbot help and contact screen</li>
+              </ul>
+              <p class="split-note">Described from the project README. I am not presenting these as my commits.</p>
+            </article>
+
+            <article class="split-panel split-panel--violet reveal" style="--delay: 100ms">
+              <div class="split-heading"><span class="split-icon" aria-hidden="true">＋</span><h3>What I would explore next</h3></div>
+              <ul class="split-list">
+                <li>A pre-send summary showing each validated recipient</li>
+                <li>A lighter onboarding checklist for first-time setup</li>
+                <li>Template version history for resumes and letters</li>
+                <li>An application status tracker across roles</li>
+                <li>Clearer guidance on storing email credentials safely</li>
+              </ul>
+              <p class="split-note">Proposed ideas only. None are presented as implemented or measured.</p>
+            </article>
+          </div>
+
+          <div class="case-actions reveal">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/Priyanshusinha-A/MMR-Job-Assistance-"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open the MMR repository
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/Anishekka"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit my GitHub profile
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="section-kicker">Where I am now</p>
+            <h2 id="skills-title">Skills, separated honestly.</h2>
+            <p class="section-intro">
+              I’m early in my product career. Here is what I can use today, the concepts I can discuss, and the areas I’m
+              actively learning — without overstating any of them.
+            </p>
+          </header>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card__head">
+                <span class="skill-index">A</span>
+                <div><p class="skill-state skill-state--now">Currently use</p><h3>Hands-on foundations</h3></div>
+              </div>
+              <p class="skill-desc">Beginner-level, practised through coursework and the MMR case study.</p>
+              <div class="chip-cloud">
+                <span>Product lifecycle basics</span><span>User problems &amp; personas</span><span>Feature prioritization</span>
+                <span>PRDs</span><span>User stories</span><span>Acceptance criteria</span><span>Basic roadmaps</span>
+                <span>Excel / Google Sheets</span><span>Slides</span><span>Jira / Trello</span><span>Figma basics</span><span>SQL basics</span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 80ms">
+              <div class="skill-card__head">
+                <span class="skill-index">B</span>
+                <div><p class="skill-state skill-state--know">Concepts I understand</p><h3>Product thinking</h3></div>
+              </div>
+              <p class="skill-desc">Ideas I can explain and apply to structured case-study work.</p>
+              <div class="chip-cloud">
+                <span>Problem framing</span><span>Research basics</span><span>Competitor analysis</span><span>Feedback synthesis</span>
+                <span>Impact / effort reasoning</span><span>Agile / Scrum fundamentals</span><span>Stakeholder communication</span>
+                <span>Team collaboration</span><span>Presentation</span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal" style="--delay: 160ms">
+              <div class="skill-card__head">
+                <span class="skill-index">C</span>
+                <div><p class="skill-state skill-state--learning">Actively learning</p><h3>Next skills to grow</h3></div>
+              </div>
+              <p class="skill-desc">Deliberate learning areas — not claimed as proficiencies.</p>
+              <div class="chip-cloud chip-cloud--learning">
+                <span>Practical usability testing</span><span>Product analytics</span><span>Advanced SQL</span>
+                <span>Prioritization frameworks in practice</span><span>Figma proficiency</span><span>Roadmap ownership</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="working-note reveal">
+            <p class="working-note__label">How I work</p>
+            <div class="working-steps">
+              <span>Structure the problem</span><b>→</b><span>Write it down clearly</span><b>→</b><span>Validate before claiming</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-panel reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">Get in touch</p>
+            <h2 id="contact-title">Let’s talk about product thinking.</h2>
+            <p>
+              I’m available for product management internships and beginner PM roles. Immediate availability; open to
+              remote, hybrid, or on-site work.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:anishekka424@email.com">
+                Email me <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="btn btn-ghost" href="resume_pm.pdf" download>
+                Download resume <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="detail-row"><span>Name</span><strong>Anish Raj Ekka</strong></div>
+            <div class="detail-row"><span>Role</span><strong>Aspiring Product Manager</strong></div>
+            <div class="detail-row"><span>Email</span><a href="mailto:anishekka424@email.com">anishekka424@email.com</a></div>
+            <div class="detail-row"><span>Phone</span><a href="tel:+919861715327">+91-9861715327</a></div>
+            <div class="detail-row"><span>Location</span><strong>Sundargarh, Odisha · 770073</strong></div>
+            <div class="detail-row"><span>Education</span><strong>B.Tech CSE, expected 2027 · CGPA 7.82</strong></div>
+            <div class="detail-row">
+              <span>GitHub</span>
+              <a href="https://github.com/Anishekka" target="_blank" rel="noopener noreferrer">github.com/Anishekka ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 3 35 11.5v17L20 37 5 28.5v-17L20 3Z" stroke="currentColor" stroke-width="1.6" />
+              <circle cx="20" cy="20" r="2.8" fill="currentColor" />
+            </svg>
+          </span>
+          <p><strong>Anish Raj Ekka</strong><br /><small>An interactive product case study</small></p>
+        </div>
+        <p class="footer-note">Built with clarity, not inflated claims. © <span id="year">2026</span></p>
+        <a class="footer-link" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
