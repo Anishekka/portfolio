@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Anish Raj Ekka — Product Thinking Portfolio
 
 An interactive, single-page portfolio built as a product case-study experience. Visitors follow ten product-management stages — Problem Discovery → Analytics — with persistent scroll progress, a lightweight animated 3D ecosystem, and clearly separated claims about what is understood, practised, proposed, and implemented.
@@ -89,3 +90,7 @@ No environment variables or API keys are required.
 - Fonts are loaded from Google Fonts with system fallbacks; the site remains readable if fonts are unavailable.
 - The hero uses Canvas 2D rather than WebGL to keep the experience light and recruiter-friendly.
 - Motion is disabled or reduced automatically when `prefers-reduced-motion: reduce` is set.
+=======
+# portfolio
+let me tell you who am I
+>>>>>>> 512d059c30b2dc52bccc6d8ba4abe09f9bc2f3f1
