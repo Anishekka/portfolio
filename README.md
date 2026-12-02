@@ -1,96 +1,202 @@
-<<<<<<< HEAD
-# Anish Raj Ekka — Product Thinking Portfolio
+🚀 Anish Raj Ekka | Product Thinking Portfolio
+From Understanding Problems to Designing Better Products.
 
-An interactive, single-page portfolio built as a product case-study experience. Visitors follow ten product-management stages — Problem Discovery → Analytics — with persistent scroll progress, a lightweight animated 3D ecosystem, and clearly separated claims about what is understood, practised, proposed, and implemented.
+<p align="center">
+<a href="https://anishekka.github.io/portfolio/">
+<img src="https://img.shields.io/badge/🌐_EXPLORE_LIVE_PORTFOLIO-Visit_My_Portfolio-00D9FF?style=for-the-badge" alt="Explore Live Portfolio"/>
+</a>
+<a href="https://github.com/Anishekka">
+<img src="https://img.shields.io/badge/GitHub-Anishekka-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+</p>
 
-## What is included
+👋 About Me
 
-- **Dark futuristic theme** using midnight navy / near-black backgrounds, electric blue and cyan accents, violet gradients, glass surfaces, soft glowing borders, and restrained depth.
-- **Abstract 3D visual identity** drawn on a dependency-free Canvas 2D scene: a floating digital core connected to Users, Research, Strategy, Design, Development, and Analytics, with animated data packets, drifting particles, orbit rings, and mouse-responsive parallax.
-- **Persistent journey line** across all ten stages, with continuous progress, current-stage highlighting, completed stages, progressively revealed artifacts, and a mobile sticky progress bar.
-- **Honest content structure**:
-  - skills used today, concepts understood, and skills being learned are separate;
-  - MMR product-analysis contribution is separate from the repository's implementation;
-  - proposed improvements are labelled as proposals, not shipped features;
-  - no fabricated employment, certifications, clients, KPIs, or LinkedIn profile.
-- **Mobile-first performance**: simplified particle count and frame rate, no complex WebGL, reduced motion support, passive scroll listeners, requestAnimationFrame throttling, and canvas pausing when offscreen or when the tab is hidden.
+Hi, I'm Anish Raj Ekka, an aspiring Product Manager passionate about understanding users, identifying meaningful problems, and transforming ideas into thoughtful product experiences.
 
-## Content sources
+I believe great products don't begin with features. They begin with understanding people.
 
-All personal and project facts come from `resume_pm.pdf` and the public GitHub repository linked from the resume:
+My approach to product management revolves around:
 
-- Name: **Anish Raj Ekka**
-- Role: **Aspiring Product Manager / Product Management Intern**
-- Contact details, education, skills, and MMR case-study contribution: `resume_pm.pdf`
-- GitHub profile: <https://github.com/Anishekka>
-- MMR repository: <https://github.com/Priyanshusinha-A/MMR-Job-Assistance->
+🔍 Problem Discovery: Understanding users, their needs, and pain points.
+🧠 Product Strategy: Connecting user problems with business objectives.
+🎯 Prioritization: Evaluating opportunities and making informed decisions.
+🎨 Product Design: Thinking about intuitive and meaningful user experiences.
+⚙️ Execution: Understanding requirements, workflows, and development processes.
+📊 Analytics: Using metrics and insights to evaluate product performance.
 
-The MMR repository is a JavaFX desktop app documented by its project team. The portfolio explicitly states that the listed implemented features are **not claimed as personal commits**. My documented contribution is product analysis and documentation: workflow analysis, module organisation, requirement definition, and usability considerations.
+This portfolio represents my evolving product mindset, practical project exposure, and continuous learning journey.
 
-## Files
+🌐 Explore My Portfolio
 
-```text
-index.html                 Semantic page content and all ten journey stages
-assets/css/styles.css      Design system, glassmorphism, responsive layouts, animations
-assets/js/app.js           Reveal observer, journey progress, canvas ecosystem
-favicon.svg                Abstract brand mark (no photograph)
-resume_pm.pdf              Source resume, linked for download
-server.js                  Dependency-free local preview server
-tests/site.spec.js         Playwright content + interaction tests
-playwright.config.js       Local server and browser test configuration
-```
+<p align="center">
+<a href="https://anishekka.github.io/portfolio/#journey">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PRODUCT_JOURNEY-00CFFF?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore Product Journey"/>
+</a>
+</p>
 
-No build step is required. The site is plain HTML, CSS, and JavaScript.
+👉 Visit My Live Portfolio
 
-## Local preview
+Instead of presenting a conventional resume-style website, I designed an interactive experience that takes visitors through ten interconnected stages of product management.
 
-```bash
-npm run serve
-```
+My Product Management Journey
+#	Stage	What It Explores
+01	🔍 Problem Discovery	Identifying meaningful user problems
+02	👥 User Research	Understanding users and their needs
+03	📌 Problem Definition	Structuring and defining problems
+04	💡 Ideation	Exploring possible solutions
+05	🎯 Product Strategy	Connecting solutions with objectives
+06	⚖️ Prioritization	Evaluating opportunities and trade-offs
+07	📝 Product Requirements	Translating ideas into requirements
+08	🎨 Product Design	Thinking through user experiences
+09	⚙️ Development	Understanding product execution
+10	📊 Analytics	Evaluating outcomes through metrics
 
-Or directly:
+The central idea: Product management is not just about deciding what to build. It is about understanding why something should be built.
 
-```bash
-node server.js
-```
+💼 Featured Project: MMR – Job Assistance
 
-Open <http://127.0.0.1:4173>.
+One of my documented project contributions is associated with MMR – Job Assistance, a JavaFX-based desktop application.
 
-## Tests
+🔗 Explore MMR GitHub Repository
 
-Install dependencies and the Chromium browser once:
+My contribution focuses on the product-analysis and documentation side of the project.
 
-```bash
+Areas of Contribution
+Analyzing application workflows.
+Organizing modules and functionality.
+Defining product requirements.
+Considering usability and user experience.
+Documenting product-related observations.
+
+Transparency matters: The repository contains implementation work by the project team. I do not claim ownership of implementation commits or features that I did not personally develop.
+
+🛠️ Portfolio Technology Stack
+
+The portfolio is built using lightweight web technologies without requiring a frontend framework or build system.
+
+Technology	Purpose
+HTML5	Semantic structure and content
+CSS3	Responsive design and visual system
+JavaScript	Interactions and animations
+Canvas 2D	Animated digital ecosystem
+Playwright	Browser testing
+Node.js	Local preview server
+GitHub Pages	Deployment
+✨ Design Highlights
+🌌 Dark futuristic interface with midnight navy backgrounds.
+💎 Glassmorphism surfaces and subtle glowing accents.
+🔵 Electric blue, cyan, and violet visual identity.
+🪐 Interactive animated ecosystem using Canvas 2D.
+🔗 Connected product-management journey visualization.
+📱 Responsive layouts for desktop and mobile.
+♿ Reduced-motion support and accessibility considerations.
+⚡ Performance & Engineering
+
+Beyond visual design, the portfolio considers usability and performance.
+
+Lightweight Canvas 2D instead of complex WebGL.
+RequestAnimationFrame-based animation updates.
+Reduced animation complexity on mobile.
+Passive scroll listeners.
+Canvas pausing when outside the viewport.
+Background-tab animation suspension.
+Reduced-motion preference support.
+No unnecessary runtime dependencies.
+🧪 Testing & Quality Assurance
+
+The project includes Playwright tests covering:
+
+Personal identity and content accuracy.
+Correct GitHub repository links.
+All ten product-management stages.
+Accurate project contribution descriptions.
+Journey progress and stage highlighting.
+Canvas rendering.
+Mobile responsiveness and horizontal overflow.
+Reduced-motion behaviour.
+Run Locally
+bash
+git clone https://github.com/Anishekka/portfolio.git
+cd portfolio
+
 npm install
 npx playwright install chromium
-```
 
-Run the test suite:
+npm run serve
 
-```bash
+
+Open:
+
+text
+http://127.0.0.1:4173
+
+
+Run tests:
+
+bash
 npm test
-```
 
-The tests check identity accuracy, absence of LinkedIn/placeholder links, correct GitHub URLs, all ten stages in order, honest contribution wording, journey highlighting, canvas rendering, mobile overflow, and reduced-motion behaviour.
+📂 Project Structure
+text
+portfolio/
+│
+├── index.html
+├── favicon.svg
+├── resume_pm.pdf
+├── server.js
+├── playwright.config.js
+│
+├── assets/
+│   ├── css/
+│   │   └── styles.css
+│   │
+│   └── js/
+│       └── app.js
+│
+└── tests/
+    └── site.spec.js
 
-## Deployment
+🚀 Deployment
 
-This is a static site and can be deployed to GitHub Pages, Netlify, Vercel, Cloudflare Pages, or any static host.
+The portfolio is a static website and can be hosted using:
 
-For GitHub Pages:
-
-1. Publish the repository branch/root containing `index.html`.
-2. Keep `.nojekyll` at the root so all asset folders are served unchanged.
-3. Set the site source to the deployed branch.
+GitHub Pages
+Netlify
+Vercel
+Cloudflare Pages
 
 No environment variables or API keys are required.
 
-## Design notes
+Live Website: https://anishekka.github.io/portfolio/
 
-- Fonts are loaded from Google Fonts with system fallbacks; the site remains readable if fonts are unavailable.
-- The hero uses Canvas 2D rather than WebGL to keep the experience light and recruiter-friendly.
-- Motion is disabled or reduced automatically when `prefers-reduced-motion: reduce` is set.
-=======
-# portfolio
-let me tell you who am I
->>>>>>> 512d059c30b2dc52bccc6d8ba4abe09f9bc2f3f1
+🎯 My Product Philosophy
+
+I believe every meaningful product decision should answer five fundamental questions:
+
+Who are we building for? Understand the target users.
+What problem are we solving? Identify the real pain point.
+Why does it matter? Connect user needs with business value.
+What should we prioritize? Make thoughtful decisions under constraints.
+How will we measure success? Define meaningful outcomes.
+
+My goal is to keep developing these skills through practical projects, experimentation, feedback, and continuous learning.
+
+🤝 Let's Connect
+
+I'm always interested in connecting with people who enjoy discussing products, solving problems, sharing ideas, and building meaningful experiences.
+
+<p align="center">
+<a href="https://github.com/Anishekka">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<a href="https://anishekka.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Explore_My_Journey-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+</p>
+
+<p align="center">
+<b>Built with curiosity, structured thinking, and a passion for product management.</b>
+<br/>
+<i>Think deeply. Build thoughtfully. Learn continuously.</i>
+</p>
