@@ -143,7 +143,7 @@ portfolio/
 │
 ├── index.html
 ├── favicon.svg
-├── resume_pm.pdf
+├── Anish_Raj_Ekka.pdf
 ├── server.js
 ├── playwright.config.js
 │

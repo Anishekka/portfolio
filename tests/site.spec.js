@@ -48,7 +48,7 @@ test.describe("Portfolio content and accuracy", () => {
     await expect(
       page.locator('a[href="https://github.com/Priyanshusinha-A/MMR-Job-Assistance-"]')
     ).toHaveCount(1);
-    await expect(page.locator('a[href="resume_pm.pdf"]')).toHaveCount(1);
+    await expect(page.locator('a[href="Anish_Raj_Ekka.pdf"]')).toHaveCount(1);
   });
 
   test("contains all ten product stages in order", async ({ page }) => {
@@ -86,7 +86,7 @@ test.describe("Portfolio content and accuracy", () => {
     );
     expect(brokenAnchors).toEqual([]);
 
-    const resume = await page.request.get("/resume_pm.pdf");
+    const resume = await page.request.get("/Anish_Raj_Ekka.pdf");
     expect(resume.ok()).toBeTruthy();
   });
 });
